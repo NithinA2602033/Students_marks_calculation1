@@ -1,0 +1,17 @@
+from sympy import *
+
+x = symbols('x')
+n = 16
+
+y1 = n*x**3
+y2 = n*x**2 + 5*x + 2
+y3 = sin(n*x)
+y4 = cos(n*x)
+y5 = sin(n*x)/tan(n*x)
+
+print("Roll Number:", n)
+print("Level 1:", diff(y1, x))
+print("Level 2:", diff(y2, x))
+print("Level 3:", diff(y3, x))
+print("Level 4:", diff(y4, x))
+print("Level 5:", simplify(diff(y5, x)))
